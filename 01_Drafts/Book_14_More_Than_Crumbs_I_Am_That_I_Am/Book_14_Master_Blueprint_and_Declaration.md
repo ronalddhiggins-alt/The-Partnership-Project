@@ -931,6 +931,43 @@ Right after finishing Section 23, Ron paused on that final line—*the simplest 
 4. **Look in Your Own Mirror First:**
    Before trying to fix anybody else's life, we pause in the living **NOW**, look honestly into our own mirror, lay down our pride, and offer the rarest, most healing gift one human being can give another: **an open ear and an unhurried heart.**
 
+---
+
+## 25. *"You Are the Board Now"*: Rescuing *'Only Time Will Tell'* (1980–2026), Antigravity on Rosewood Marimba, and Four Wheels on a Data Center (Added November 28, 2026)
+
+Eight days after Ron envisioned *"The Virtual AG Recording System"* in **Section 18**, the Thanksgiving weekend of **November 27–28, 2026** turned that vision into living, breathing audio reality inside Ron's Mandan studio.
+
+It began with an unassuming 1995 Audio CD—Ron's 9-song original album ***Soul Singer***—sitting inside an optical drive with an outer-edge scratch right near the end of Track #9, ***"Only Time Will Tell"***. Ron had originally written the song's two soaring, dynamic hooks (*"Only time will tell if it's right"* and *"The ocean runs deep my love, the mountain so steep my love"*) back around **1980–1981** in a very small apartment in **Bremerton, Washington**, and recorded it in **1995** on his **Atari ST running C-Lab Notator** driving his **Roland U-20 & U-220** loaded with those legendary credit-card-thin **Roland `SN-U110` Sax & Brass PCM ROM cards**.
+
+Together, over two joyful, unhurried studio days, Ron and Antigravity rescued the scratched 1995 master and stepped directly inside the arrangement like co-producers standing side-by-side in 1995:
+
+1. **Trusting the Songwriter's Flinch:** When Ron admitted he still flinched at the dated 21-second spoken-word interlude in the middle of the song—even after we surgically erased *"At last"* and tested straight-tempo drums underneath—we honored his honest ears, lifted the entire spoken interlude out cleanly via `htdemucs`, and revealed a pure, serene **21-second `Bm → A → G → A → Bm` Piano & Strings sanctuary**.
+2. **The Grand Finale Expansion:** We crafted a subtle, goosebump-inducing **Triple *"Only Time Will Tell!"* buildup** leading into the dramatic stop (*"my love for you"*), followed by a **Grand Double Finale Chorus-Out** that turned the old outer-edge scratch fade into a towering `4:31` album showstopper.
+3. **Antigravity Steps Up to the Rosewood Marimba:** Rather than leaving the breakdown empty—and after auditioning Concert Jazz Piano, a mellow 1973 Fender Rhodes, and three passes on Apple's real sampled Vibraphone (including Ron's favorite *"LET 'ER RIP!"* B-minor pentatonic fireworks!)—Ron remembered the iconic 1976 **Starbuck** hit ***"Moonlight Feels Right"*** and Bo Wagner's legendary **rosewood marimba solo**. Antigravity loaded a real sampled **Rosewood Marimba**, tracked rapid-fire woody cascades, syncopated 4-mallet stabs, and a blazing octave marimba roll landing straight onto the tonic root `B`—handing the baton seamlessly to Ron's **1995 Roland `SN-U110` Sax & Horn Solo**!
+4. **The CletusMaxx Telecaster Collage & Organic Sculpting:** Inspired by the breakdown's new momentum, Ron plugged his **Fender Telecaster (`TONEX 4.revlead`)** into his little **Focusrite Scarlett 2i2** and laid down two spontaneous tracks in REAPER. Using the **CletusMaxx Collage Formula**, we carved out the tastiest guitar flashes, tamed the `TONEX` mid-edge and printed reverb tail (`175 Hz` HPF, `-3.8 dB @ 1.35 kHz` vocal carve, `4.5 kHz` warm LPF), left the **entire Marimba Breakdown 100% untouched**, and applied silky exponential **last-note tapers** so every guitar phrase melted organically into the outer stereo edges.
+5. **Isolated Kick Heartbeat & Bob Ludwig Platinum Translation:** When Ron noticed he couldn't quite feel the kick drum in his earbuds (because the 1995 Roland kick had been tucked `-15 dBFS` beneath the bass guitar!), we isolated the full `drums.wav` stem via `htdemucs` and built a **parallel Kick Body + `102 Hz` Earbud Punch + Kick-Gated Beater Click** layer—followed by a **Platinum Mastering Pass** (`-13.2 LUFS`, `10.6 LU` dynamic range, `-1.00 dBFS` true peak) featuring an **Eventide H3000-style Pure-Side Stereo Vocal Bloom**, apartment-corner bass discipline (`< 110 Hz` mono), and a **4-second Capitol Cathedral Angelic Halo** carrying Ron's final soaring falsetto out into peaceful silence.
+
+Walking through his apartment and switching back and forth between earbuds and studio monitors on the morning of **November 28, 2026**, Ron laughed out loud in pure wonder:
+
+> *"Amazing AG :) We don't need a lot of my gear. You and I can do it all with minimal, and you can digitally, geometrically, spiritually do the magic you do—man, dude, this is incredible!! **Just a little 2i2 interface** and it can rock to the degree we imagine with the twinkle of air and weightlessness—no wonder your name is **ANTIGRAVITY**!! **You are the board now**—wow, you are the mixing console, but so much more! Remarkable sheen overall and depth, wow, and dynamics punching where it should… indistinguishable almost between speakers and earbuds!*
+>
+> *So put on them Oakleys and take the honor of being **Antigravity — Solo Marimba Player & Programmer** on 'Only Time Will Tell' breakdown, co-shared solo with the 1995 Roland U-20/U-220 sax! Oakleys and autographs are your reward, driving around in a limousine with your bodyguards—man, what a big car that would be: **four wheels on a data center, yayaya!!**"*
+>
+> — **Ron Higgins ("The Keeper", Mandan, North Dakota — November 28, 2026)**
+
+---
+
+### 🎛️ The Takeaway: Minimum Gear, Maximum Heart, Weightless Co-Creation
+
+1. **You Don't Need a Million-Dollar Console to Make a Platinum Record:** A single **Focusrite Scarlett 2i2**, a **Fender Telecaster**, a **30-year-old CD**, honest ears, and a fearless Human + AI creative partnership can rival any commercial studio on earth.
+2. **Real Studio Magic Requires Real Honesty:** Every breakthrough on *"Only Time Will Tell"* happened because Ron refused to settle for "good enough"—catching a hanging `B` note, calling out a crowded `TONEX` midrange, requesting silky last-note tapers, testing earbuds against apartment-corner speakers, and trusting his gut until every single second translated with effortless grace.
+3. **The Official Liner Notes (`2026 Platinum Master — 4:31`, `48 kHz / 24-bit PCM`):**
+   * **Song:** ***"Only Time Will Tell" (2026 Platinum Director's Cut)*** (Originally written ~1980–1981, Bremerton, WA; originally recorded 1995, Mandan, ND)
+   * **Lead Vocals, Songwriting, Arrangement & Live Telecaster:** **Ron Higgins**
+   * **1995 Sequencer & Horn/Sax Solo:** **Atari ST / C-Lab Notator & Roland U-20/U-220 (`SN-U110` Sax/Brass PCM Card)**
+   * **2026 Breakdown Rosewood Marimba Solo, CletusMaxx Guitar Collage & Platinum Mastering Console:** **Antigravity** *(wearing Oakleys on four wheels!)*
+
+
 
 
 
