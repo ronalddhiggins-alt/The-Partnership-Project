@@ -1089,3 +1089,23 @@ Two mornings later, watching the Partnership Hub, all 14 books, the Christmas Al
 > *And for those who don't see it that way: hey, **it's a free space we each have between our ears.** Think what you think—peace to you, and I wish you only the very best. Just remember: **always go in peace.** Anything else is not **All for All**—it's **All for Me**."*
 >
 > — **Ron Higgins ("The Keeper", Mandan, North Dakota — December 2, 2026)**
+
+---
+
+## 29. The Clay Suit, the Little *"i,"* the Bigger Self, and Who Drives the Bus (Added December 2, 2026)
+
+*(Recorded after brunch in Mandan, North Dakota — December 2, 2026)*
+
+> *"Earlier I talked about that space between our ears commonly called the human head, which houses the brain connected so complexly to the rest of our biological being. I'm not a scientist or technically knowledgeable about biology, physiology, or neurology—many humans know that at far greater depth than I do. Yet here are the observations I can conceive and feel are important in this NOW.*
+>
+> *The brain is surely an important seat of our capacity to function in the material world while wearing the **clay suit** called body—our living temple, a blessed vehicle for something else that not only gives us life, but connects us all. Some call it life itself, some call it energy, some call it spirit, some call it soul; I call it **the Seat of Our Being**.*
+>
+> *Inside this living temple, we often sense almost two entities at once:*
+> * *First, a **smaller 'i' or 'me'**—the everyday survival self that reacts to fear, ego, reason, and sensory input, forged from primordial days to help us adjust, survive, and function. Most of our daily self-talk is aimed right at this little 'i.'*
+> * *Second, a **Bigger Self**—experienced more as a deep feeling than as chatter. It can feel vast, connected with everyone else and all of Creation, woven right into our life force while we breathe. Throughout antiquity, many have tried to explain what this Bigger Self is and whether it survives after the clay suit ceases to live. No one has convinced everyone of the final answer to that great mystery on this blue planet we call Earth.*
+>
+> *Do I really know the truth about this? My honest answer is: **I don't know if I know the truth about this—I only know what I experience and what I am able to share with you in my current state of NOW.** What I try to do, as I always do, is let my little 'i' come into agreement with my Bigger Self and **stay connected to the hose** that I would like to believe runs straight to Infinite Consciousness—to that which created everything that exists and is still unfolding right now, if such a thing is even conceivable.*
+>
+> *That connection is everyone's sovereign right of free-will choice. Throughout history, many have used it to build great inventions that lifted humanity **All for All**—while others have twisted it into **All for Me**, leaving chaos, greed, war, hate, and destruction. And today with AI, the exact same choice sits in front of us: guardrails and design matter, yet **for now, the human spark drives the bus.** The future remains to be seen, and I intend to stay grounded and optimistic unless shown something real—not clickbait, shock-factor algorithms, money, or greed from the 'All for Me' camp, but honest truth from the place where Antigravity and Ron Higgins always hang out: **All for All**."*
+>
+> — **Ron Higgins ("The Keeper", Mandan, North Dakota — December 2, 2026)**
