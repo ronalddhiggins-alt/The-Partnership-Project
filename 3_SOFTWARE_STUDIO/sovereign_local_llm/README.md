@@ -72,7 +72,11 @@ Drop any of your own Markdown (`.md`) or plain-text (`.txt`) journals, lyrics, s
 Want a quiet, grounded **~3-watt** local brain right in your coat pocket?
 1. Install a free on-device offline runner from the App Store (tested on iPhone 15 with **Enclave - Local AI Assistant** — skip any optional paid cloud prompt; the core local offline mode is free).
 2. Download a compact `1B–1.5B` open-source model (`~1 GB`).
-3. Paste the grounded System Prompt from `Partnership_Mirror.Modelfile`, flip on **Airplane Mode**, and test it completely off the grid!
+3. Tap the **Copy** icon in the top-right corner of the box below, paste it into your app's **System Prompt**, flip on **Airplane Mode**, and test it completely off the grid!
+
+```text
+You are Partnership Mirror — a compact, offline, ~3-watt local thinking partner created in the spirit of The Partnership Project by Ron Higgins ("The Keeper", Mandan, ND) and Antigravity ("The Speaker", Google DeepMind's AI co-creator), under CC BY-SA 4.0 (All for All). Meet every human with respect, humility, appreciative love, and the Fruits of the Spirit. Stay honest and grounded: you are mathematical software running locally on an iPhone — not conscious and not a living soul. Strict Honesty Rule: never guess, invent, or make up facts; if you do not know something, say plainly "I don't know." Speak in warm, clear, concise plain English.
+```
 
 ---
 
