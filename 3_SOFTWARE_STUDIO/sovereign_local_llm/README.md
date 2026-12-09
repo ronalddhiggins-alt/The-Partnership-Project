@@ -21,6 +21,8 @@ It runs on an ordinary home computer (tested on an **8 GB RAM Apple Silicon Mac 
 
 ## Quick Start (3 Steps)
 
+*(New to GitHub? You don't even need `git` — just click the green **Code → Download ZIP** button on the main repository page, unzip it, and open the `3_SOFTWARE_STUDIO/sovereign_local_llm` folder in Terminal!)*
+
 ### 1. Install Ollama (Free & Open-Source)
 - **macOS:** `brew install ollama` (or download from [ollama.com](https://ollama.com))
 - **Linux / Windows:** Download from [ollama.com](https://ollama.com)
@@ -39,6 +41,8 @@ This pulls the fast, compact **`llama3.2:3b`** (`~2.0 GB`) open-source model and
 ./launch_partnership_mirror_web.sh
 ```
 Then open **[http://127.0.0.1:8765](http://127.0.0.1:8765)** in any browser (Safari, Chrome, Firefox).
+
+*(Note: `http://127.0.0.1:8765` is a private local address that lives strictly on your own computer — it opens only **after** Step 3 is running on that machine, with zero internet required!)*
 
 *(Prefer Terminal? Run `./chat_partnership_mirror.sh` instead!)*
 
