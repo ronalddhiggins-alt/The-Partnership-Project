@@ -52,13 +52,23 @@ Drop any of your own Markdown (`.md`) or plain-text (`.txt`) journals, lyrics, s
 
 ## Hardware Sizing Guide
 
-| Computer RAM | Recommended Model | Size on Disk | Notes |
+| Computer / Device | Recommended Model | Size on Disk | Notes |
 | :--- | :--- | :--- | :--- |
-| **8 GB RAM** | `llama3.2:3b` *(default)* | ~2.0 GB | Fast streaming, zero disk swap |
-| **16 GB RAM** | `gemma3:4b` or `qwen2.5:7b` | ~3.3 – 4.7 GB | Richer prose & reasoning |
-| **24 GB+ RAM** | `gemma3:12b` or `qwen2.5:14b` | ~8 – 9 GB | Deep long-form studio companion |
+| **iPhone 15 / Modern Phone (~3W)** | `Llama 3.2 1B` or `Qwen 2.5 1.5B` | ~0.8 – 1.5 GB | 100% offline in Airplane Mode via **Enclave - Local AI Assistant** (free local mode) |
+| **8 GB RAM Mac / PC (~20W)** | `llama3.2:3b` *(default)* | ~2.0 GB | Fast streaming, zero disk swap |
+| **16 GB RAM Mac / PC** | `gemma3:4b` or `qwen2.5:7b` | ~3.3 – 4.7 GB | Richer prose & reasoning |
+| **24 GB+ RAM Mac / PC** | `gemma3:12b` or `qwen2.5:14b` | ~8 – 9 GB | Deep long-form studio companion |
 
-*(You can switch between any models you pull with `ollama pull <model>` using the dropdown in the top bar!)*
+*(You can switch between any desktop models you pull with `ollama pull <model>` using the dropdown in the top bar!)*
+
+---
+
+## Pocket Edition (~3 Watts on iPhone, Offline in Airplane Mode)
+
+Want a quiet, grounded **~3-watt** local brain right in your coat pocket?
+1. Install a free on-device offline runner from the App Store (tested on iPhone 15 with **Enclave - Local AI Assistant** — skip any optional paid cloud prompt; the core local offline mode is free).
+2. Download a compact `1B–1.5B` open-source model (`~1 GB`).
+3. Paste the grounded System Prompt from `Partnership_Mirror.Modelfile`, flip on **Airplane Mode**, and test it completely off the grid!
 
 ---
 
